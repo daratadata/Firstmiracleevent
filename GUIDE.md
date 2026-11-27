@@ -44,3 +44,14 @@ Après toute modification : glissez à nouveau le dossier dans Netlify, puis rec
 2. **Fidélité** : réglages dans `config.js` (`LOYALTY` : points par FCFA, niveaux, avantages). Les clients voient leur carte dans « 👤 Compte ». Vous créditez les points depuis un proforma (⭐ Créditer les points fidélité) ou depuis Gestion > Clients (± pts).
 3. **Avis** : les clients connectés laissent une note et un commentaire ; l'avis est publié après votre validation dans Gestion > Avis. Vous pouvez aussi y ajouter un avis reçu par WhatsApp.
 4. **Proformas** : sections (ex. « Location de matériel »), désignation libre, détail sous chaque article, ajout depuis le catalogue par cases à cocher, boutons ↑ ↓ pour réordonner.
+
+## Catalogue de départ et photos
+- **Une seule fois** : Supabase > SQL Editor > collez `catalogue.sql` > Run. Le catalogue complet (services + 44 articles avec photos du dossier `catalogue/`) est chargé, sans doublon si vous le relancez. Les articles dont le prix est à 0 s'affichent « Sur devis ».
+- Les prix du catalogue de départ sont des exemples : corrigez-les dans Gestion > Catalogue.
+- **Photos** : elles s'affichent en entier (jamais coupées) sur un fond flou, et un clic les agrandit en plein écran. À l'envoi depuis la gestion, chaque photo est automatiquement redimensionnée (1600 px max) pour que le site reste rapide.
+
+- **Important** : déposez sur Netlify le dossier complet, y compris le sous-dossier `catalogue/` (les photos), sinon les images n'apparaîtront pas.
+
+## Catalogue partenaire (55 articles)
+- Supabase > SQL Editor > collez `catalogue2.sql` > Run, **une seule fois** (sans doublon si relancé). Il ajoute les 55 articles avec leurs photos (dossier `catalogue/`) et complète l'article « Centres de table floraux sur support doré ».
+- Les prix sont ceux affichés sur les captures du partenaire : ajustez-les à vos tarifs dans Gestion > Catalogue (✎).
